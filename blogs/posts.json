@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "seo-in-2025-ai-powered-search",
+    "title": "SEO in 2025: AI-Powered Search, SGE & Future-Proof Strategies",
+    "excerpt": "Discover how AI and Google’s June 2025 Core Update are reshaping SEO. Learn to optimize for SGE, E-E-A-T, voice search, and AI-driven rankings to stay ahead.",
+    "image": "assets/imgs/blogs/blog1/4.jpg",
+    "tags": ["SEO", "AI", "Search", "2025"],
+    "date": "2025-09-04"
+  },
+  {
+    "slug": "digital-marketing-in-2025-ai-privacy-strategies",
+    "title": "Digital Marketing in 2025: AI, Privacy & Future-Ready Strategies",
+    "excerpt": "Explore how AI, automation, and privacy-first strategies are transforming digital marketing in 2025. Learn to balance personalization, compliance, and growth.",
+    "image": "assets/imgs/blogs/blog1/6.jpg",
+    "tags": ["Digital Marketing", "AI", "Privacy", "2025"],
+    "date": "2025-09-07"
+  },
+  {
+    "slug": "ai-marketing-2025-strategic-transformation",
+    "title": "AI in Marketing 2025: Beyond Automation to Strategic Transformation",
+    "excerpt": "Discover how AI is reshaping marketing in 2025, from advanced personalization and predictive analytics to real-time optimization and human-AI collaboration.",
+    "image": "assets/imgs/blogs/blog1/8.jpg",
+    "tags": ["AI", "Marketing", "2025", "Strategy"],
+    "date": "2025-09-10"
+  },
+  {
+  "slug": "future-proof-content-strategy-2025",
+  "title": "Future-Proof Content Strategy 2025: Build Sustainable Digital Growth",
+  "excerpt": "Learn how to create a future-proof content strategy in 2025 with AI integration, audience insights, and authentic value creation to drive lasting digital success.",
+  "image": "assets/imgs/blogs/blog1/10.jpg",
+  "tags": ["Content Strategy", "Digital Marketing", "AI", "2025"],
+  "date": "2025-09-15"
+},
+{
+    "slug": "google-ads-2025-ai-smart-bidding-strategies",
+    "title": "Google Ads 2025: AI-Powered Features, Smart Bidding & Strategies",
+    "excerpt": "Explore Google Ads 2025 updates, including Smart Bidding Exploration, AI Max, and Performance Max upgrades. Learn strategies to boost ROI with AI automation.",
+    "image": "assets/imgs/blogs/blog1/googleads.jpg",
+    "tags": ["Google Ads", "AI", "Digital Marketing", "2025"],
+    "date": "2025-09-15"
+  }
+]
